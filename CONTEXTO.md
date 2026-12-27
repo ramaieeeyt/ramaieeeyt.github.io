@@ -349,8 +349,10 @@ La **marginalia izquierda** se oculta en escritorio — el lomo ocupa ese margen
 - **Sincronización con Instagram**: escrita y probada en seco
   (`scripts/sync_instagram.py` + `.github/workflows/instagram.yml`).
   **No activa** — falta el secret `IG_TOKEN`. La cuenta @ramaieeeyt ya es
-  Profesional; el bloqueo es que el registro de desarrollador de Meta pide
-  SMS a un número ecuatoriano y el usuario está en EE. UU.
+  Profesional. El registro de desarrollador de Meta pide SMS a un número
+  ecuatoriano: ya hay uno disponible (dic-2026). Cuando se active,
+  las publicaciones se suman a las fotos de los capítulos (no las reemplazan);
+  falta comprobar en la primera ejecución que la web se vuelva a publicar sola.
 - **Concurso R9 Student Website 2026 — entregado.** Lo que se entrega es
   `web extra and test/concurso/CONTEST-ARTICLE-V3-PLANTILLA.docx` exportado a
   PDF; el `.md` de al lado guarda ese texto como referencia y **ya no se genera

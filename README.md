@@ -163,16 +163,17 @@ que los pongas.
 El **Archivo** puede alimentarse solo de [@ramaieeeyt](https://www.instagram.com/ramaieeeyt/).
 Lo hace [`.github/workflows/instagram.yml`](.github/workflows/instagram.yml)
 una vez al día: llama a la API, **descarga** las imágenes al repo, las recorta a
-4:5 y escribe `assets/img/instagram/index.json`.
+4:5 y escribe `assets/img/instagram/index.json`. Después le pide a GitHub Pages
+que vuelva a publicar, porque lo que sube la propia Action no lo hace solo.
 
 Se descargan en vez de enlazarse porque **las URLs que sirve Meta van firmadas y
 caducan en días** — enlazarlas en vivo rompería el archivo solo. Además así el
 sitio sobrevive a que la API cambie: deja de traer novedades, pero no se cae.
 
-El sitio lo consume con repliegue: si el manifiesto existe, el Archivo pasa a ser
-el de Instagram; si no —o si abriste `index.html` con doble clic, donde `file://`
-bloquea el `fetch`— se queda con la lista fija de `DATA.archive`. Las dos rutas
-están probadas.
+El sitio lo consume con repliegue: las piezas fijas de `DATA.archive` (las fotos
+de los capítulos) se ven siempre y, si el manifiesto existe, las 12 publicaciones
+más recientes se **suman** detrás. Si no —o si abriste `index.html` con doble
+clic, donde `file://` bloquea el `fetch`— se ven solo las fijas.
 
 **Para activarlo** hacen falta dos cosas:
 

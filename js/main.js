@@ -345,11 +345,11 @@
     ],
 
     /* --- Archivo visual -----------------------------------------------------
-       Esta lista es el punto de partida. Si existe
-       assets/img/instagram/index.json —lo genera la GitHub Action— el archivo
-       se sustituye por lo que haya traído de @ramaieeeyt. Al abrir el sitio con
-       doble clic ese fetch falla (file:// bloquea la lectura) y se queda con
-       esta lista, que es justo lo que queremos.                              */
+       Estas piezas se ven siempre. Si existe assets/img/instagram/index.json
+       —lo genera la GitHub Action— las publicaciones más recientes de
+       @ramaieeeyt se SUMAN detrás, sin quitar ninguna. Al abrir el sitio con
+       doble clic ese fetch falla (file:// bloquea la lectura) y se ven solo
+       estas.                                                                 */
     /* El Archivo enseña los capítulos, no la directiva: la directiva ya
        tiene su propia sección justo arriba y repetirla aquí decía que la
        Rama son seis personas. Las portadas son las piezas que publicó
@@ -460,9 +460,11 @@
                 : 'assets/img/archivo/' + a.f + '.jpg' + V;
   }
 
-  /* Si la Action ya dejó su manifiesto, el archivo pasa a ser el de Instagram.
-     Si no —o si la página se abrió desde el disco— no pasa nada: se queda con
-     la lista de DATA.archive. */
+  /* Si la Action ya dejó su manifiesto, sus publicaciones se añaden al final del
+     archivo; las piezas de DATA.archive se quedan. Si no —o si la página se
+     abrió desde el disco— no pasa nada. Solo entran las más recientes: el
+     manifiesto nunca se vacía y con los años el mosaico no tendría fin. */
+  var IG_MAX = 12;
   function loadInstagram() {
     var wrap = $('#mosaic');
     if (!wrap || !window.fetch || location.protocol === 'file:') return;
@@ -470,14 +472,13 @@
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (data) {
         if (!data || !data.posts || !data.posts.length) return;
-        DATA.archive = data.posts.map(function (p) {
+        var fijas = DATA.archive.length;
+        DATA.archive = DATA.archive.concat(data.posts.slice(0, IG_MAX).map(function (p) {
           return { f: p.f, c: p.c, ig: true };
-        });
-        wrap.innerHTML = '';
-        renderArchive();
-        $$('#mosaic [data-reveal]').forEach(function (n) { n.classList.add('is-in'); });
+        }));
+        renderArchive(fijas);
       })
-      .catch(function () { /* el archivo local ya está pintado */ });
+      .catch(function () { /* las piezas fijas ya están pintadas */ });
   }
 
   /* ========================================================= 3. RENDER */
@@ -642,11 +643,14 @@
   }
 
   /* -- Archivo ------------------------------------------------------------ */
-  function renderArchive() {
+  /* `desde`: para añadir piezas sin repintar las que ya están en pantalla */
+  function renderArchive(desde) {
     var wrap = $('#mosaic');
     if (!wrap) return;
-    DATA.archive.forEach(function (a, i) {
-      var f = el('figure', 'tile');
+    var inicio = desde || 0;
+    DATA.archive.slice(inicio).forEach(function (a, k) {
+      var i = inicio + k;
+      var f = el('figure', inicio ? 'tile is-in' : 'tile');
       f.setAttribute('data-i', String(i));
       f.setAttribute('data-reveal', '');
       f.setAttribute('tabindex', '0');
