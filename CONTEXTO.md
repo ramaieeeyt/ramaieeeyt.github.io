@@ -65,12 +65,12 @@ mirarlos, no suponer.
 | **RNR 2023** — campeonas de la feria de ramas junto a ESPOCH; delegación de Ibarra (con UTN) ganó la feria de ciudades; 4 becas ETCM 2023 | [r9.ieee.org Ecuador](https://r9.ieee.org/ecuador/reunion-nacional-de-ramas-estudiantiles-ieee-2023/) |
 | **Feria IEEE YT 2025** — 26 feb, edificio SENESCYT, Urcuquí. Incluyó posesión de directivas; se autofinanció con venta de comida | [vTools m/470014](https://events.vtools.ieee.org/m/470014) |
 | **RNR Ibarra 2025** — 26–28 sep, **Universidad Técnica del Norte**. La rama **participó**, NO organizó | [vTools m/497568](https://events.vtools.ieee.org/m/497568) |
-| **460.000+ miembros en 190+ países** · Xplore con **7 M+ documentos** · hasta **40 %** de descuento en congresos | Guía de membresía de la Rama, rev. ago-2026 (Google Doc enlazado en Únete). Antes el sitio decía 420.000 y 160 países, de una nota más vieja |
+| **533.000+ miembros en 190+ países** (ieee.org/about/at-a-glance, 27-12-2026; antes 460.000) · Xplore con **7 M+ documentos** · hasta **40 %** de descuento en congresos | Guía de membresía de la Rama, rev. ago-2026 (Google Doc enlazado en Únete). Antes el sitio decía 420.000 y 160 países, de una nota más vieja |
 | Membresía estudiantil **de pregrado: ~14 USD/año**. Los ~28 son **Graduate Student** | La guía tiene una tabla de tres columnas —Graduate 28, Pregrado 14, descuento especial 7— y yo tomé la primera. Lo corrigió la directiva el 31-08-2026 |
 | Membresía estudiantil: **máx. 8 años**, vence el **31 de diciembre**, y quien entra **entre agosto y diciembre** puede extenderla al 31-dic del año siguiente | Misma guía. Ese último dato es el más útil de todos y está en el bloque del precio |
 | El **50 % de descuento** en sociedades **caducó el 15-08-2026** | Misma guía. **No lo anuncies como vigente** |
 | **No hace falta estudiar ingeniería eléctrica**: IEEE acepta computación, física, matemática aplicada y afines | Misma guía, FAQ. Es prácticamente el mapa de carreras de Yachay, y por eso está en «Qué es la Rama» |
-| **WIE es gratuita**; el resto de sociedades, 1–13 USD/año | Misma guía |
+| **WIE es gratuita para estudiantes**; el resto de sociedades, 1–16 USD/año (las de la Rama, 1–11). Mitad de precio del 1 de marzo al 15 de agosto | [ieee.org/membership/join/dues](https://www.ieee.org/membership/join/dues), cuotas 2027, leídas el 27-12-2026. Ecuador, pregrado: 14 USD |
 | Los enfoques de los diez capítulos salen de **la tabla de la guía**, no de mi resumen | Son las palabras de la propia Rama: EMBS «bioingeniería, dispositivos médicos, neurociencias, señales», CAS «diseño de circuitos, nanoelectrónica, teoría de redes», etc. |
 | Directiva 2026 (6 cargos) | Carrusel de [@ramaieeeyt](https://www.instagram.com/ramaieeeyt/) |
 | Código de rama **100119** · Región **R9** · Sede **Urcuquí, Imbabura** | Tarjetas de la rama |
@@ -120,8 +120,10 @@ ellos.
 > API pública (probado el 20-08-2026: 404). Aunque se pudiera, ahí hay datos de
 > miembros que nadie ha decidido publicar. Lo que está en las piezas, sí.
 
-> **GRSS no lleva curso** en sus piezas: solo nombre y cargo. El campo es
-> opcional y esa ficha se dibuja sin él. No lo rellenes a ojo.
+> **El curso de WIE y GRSS no viene de sus piezas**: sale de la hoja de
+> directivas de la Rama (diciembre 2026), igual que los `advisor` y las
+> actividades de `hacemos` en CIS, GRSS y CAS. El campo es opcional: si falta,
+> la ficha se dibuja sin él. No lo rellenes a ojo.
 
 ### Datos que existen pero **no** están publicados, a propósito
 
@@ -247,7 +249,7 @@ puede mostrar) **y fotos propias de la rama**. Nada más.
 | `capitulos.html` es **oscura** (`body.subpage--dark`) | Mismo campo que el hero: degradado, retícula y el ASCII con el icono de Yachay Tech. `initNav` no le pone `is-stuck` —debajo no hay papel— y `initAscii` monta `#ascii-caps`, que antes existía en el HTML pero **nadie montaba**: el `<pre>` estaba vacío |
 | Sobre el campo oscuro, cada logotipo va en su **plancha de papel** | Los diez del manual están dibujados para fondo claro: medido, entre el 24 % y el 83 % de su tinta está por debajo de luminancia 80, así que sobre el azul desaparecen. El manual **sí** trae versiones en blanco (tercera columna de cada hoja), pero no de las diez con el mismo lockup —las de WIE y SIGHT llevan su propia etiqueta clara—, así que plancharlas mantiene el conjunto parejo y las marcas intactas. Si algún día se quieren en blanco, están en `LOGOS/Logos capitulos y grupos/*.svg` |
 | «IEEE en el mundo» lleva **el mismo fondo que el hero** | El degradado radial idéntico y la misma retícula de 78 px, más su propio campo ASCII. Así la portada y la franja se leen como el mismo material y no como dos azules distintos. Si cambias el fondo del hero, **cambia también este** |
-| El precio de la membresía sale de **la guía de la Rama**, no de mi memoria | ~28 USD al año, ~14 si te inscribes a partir de marzo, y 1–13 por sociedad. Está en el Google Doc de membresía que mantiene la Rama, exportado y leído el 15-08-2026. `ieee.org` rechaza las peticiones automáticas, así que **no se puede verificar desde aquí**: por eso la ficha cita su fuente y enlaza a ieee.org para la tarifa vigente. Había además una promoción de ~7 USD que **vencía el 15-08-2026**; se dejó fuera a propósito |
+| El precio de la membresía sale de **la guía de la Rama**, no de mi memoria | ~28 USD al año, ~14 si te inscribes a partir de marzo, y 1–13 por sociedad. Está en el Google Doc de membresía que mantiene la Rama, exportado y leído el 15-08-2026. `ieee.org` rechaza las peticiones automáticas, así que **no se puede verificar desde aquí**: por eso la ficha cita su fuente y enlaza a ieee.org para la tarifa vigente. Había además una promoción de ~7 USD que **vencía el 15-08-2026**; se dejó fuera a propósito. **Actualizado el 27-12-2026:** las cuotas sí se pudieron leer en ieee.org desde un navegador; mandan esas sobre la guía |
 | El **ornamento de los márgenes** son remates ASCII, y viven **dentro de cada sección** | Los inyecta `initOrnamento()`, dos por sección, alternando lado y altura. Fijos en la ventana no servían: harían falta de un solo color que se leyera igual sobre el papel y sobre el campo oscuro, y no existe. Dentro, cada sección les da el suyo —azul al 26 % sobre papel, cian al 34 % sobre oscuro—. Van en el canal del gutter, que a 1440 mide 72 px: **ninguno puede pasar de 8 caracteres de ancho** o se mete en la columna de texto. Comprobado con `getBoundingClientRect` contra la caja real del texto: 0 invasiones |
 | El sitio lleva `robots.txt`, `sitemap.xml`, canónicas y ficha `schema.org` | Puestos el 15-08-2026 porque al buscar «IEEE Yachay» salía primero `edu.ieee.org/ec-ytu`, que está desactualizada. **Nada de esto basta por sí solo**: lo que de verdad mueve el orden son los enlaces entrantes y que la página vieja deje de competir. Ver la nota de posicionamiento más abajo |
 | Los remates van **centrados al final de cada sección**, no en los márgenes | En el canal del gutter no se veían: caben cinco caracteres a cuerpo pequeño y ahí un remate no compite con una página llena. En el cuerpo pueden ser anchos —de 225 a 304 px— y se leen como ornamento. Los inyecta `initOrnamento()` dentro de `.shell`, así heredan la anchura del texto y el color de la sección |

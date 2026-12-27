@@ -234,6 +234,10 @@
                           '</span>' : '') + ig));
       });
       b.appendChild(g);
+      if (hay(c.advisor)) {
+        b.appendChild(el('p', 'capboard__advisor',
+          'Advisor: <strong>' + esc(c.advisor) + '</strong>'));
+      }
     }
 
     /* ----------------------------------------------------------- QUÉ SOMOS */

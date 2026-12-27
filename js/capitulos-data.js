@@ -66,6 +66,7 @@ var CAPS = {
       { f:'4.jpg', name:'Giannirley Calderón', role:'Tesorera', curso:'5to - Computation' },
       { f:'5.jpg', name:'Jhonny Peñaherrera', role:'Web Master', curso:'7mo - Computation' }
     ],
+    advisor: 'Ph.D. Juan Pablo Astudillo León',
     timeline: [],
 
     fotos: []
@@ -120,6 +121,7 @@ var CAPS = {
       { f:'4.jpg', name:'Jade Mayorga', role:'Tesorera', curso:'8vo - Biomed' },
       { f:'5.jpg', name:'Camila Alvarado', role:'Web Master', curso:'6to - Biomed' }
     ],
+    advisor: 'Ph.D. Fernando Villalba Meneses',
     timeline: [],
 
     fotos: []
@@ -173,6 +175,7 @@ var CAPS = {
       { f:'4.jpg', name:'Domenica Morillo', role:'Tesorera', curso:'5to - Biomed' },
       { f:'5.jpg', name:'Alexandra Suquillo', role:'Web Master', curso:'3ro - Biomed' }
     ],
+    advisor: 'Ph.D. Diego H. Peluffo-Ordóñez',
     timeline: [],
 
     fotos: []
@@ -206,8 +209,8 @@ var CAPS = {
     ],
 
     /* Hechos de la sociedad, no actividades de este capítulo: se pueden
-       afirmar sin preguntarle a nadie. `hacemos` sigue vacío hasta que
-       haya actividades reales que contar. */
+       afirmar sin preguntarle a nadie. `hacemos` lleva las actividades
+       reales de 2026. */
     abre: [
       { t:'Transactions on Circuits and Systems',
         d:'Dividida en dos: teoría y fundamentos por un lado, sistemas y aplicaciones por otro.' },
@@ -216,7 +219,18 @@ var CAPS = {
       { t:'Cursos y escuelas',
         d:'La sociedad mantiene escuelas de verano y material formativo abierto sobre diseño de circuitos.' }
     ],
-    hacemos:  [],
+    hacemos: [
+      { t:'Curso STM32',
+        d:'ARM Cortex-M: puertos, interrupciones, ADC de 12 bits y un sensor LM35, con 16 certificados entregados. Abril.' },
+      { t:'Escritura de paper',
+        d:'Taller para redactar y estructurar artículos científicos. 3 de mayo.' },
+      { t:'Becas para estudiantes',
+        d:'Charla con experiencias de becarios y cómo preparar una postulación. 10 de mayo.' },
+      { t:'Feria de Clubes',
+        d:'Stands temáticos «Subway Surfers» (abril) y «Crepúsculo» (22 de octubre).' },
+      { t:'Sesión inaugural',
+        d:'Presentación del capítulo y de su directiva ante la comunidad. Febrero.' }
+    ],
     board: [
       { f:'1.jpg', name:'Vanessa García', role:'Chair', curso:'5to - Biomed' },
       { f:'2.jpg', name:'Daniela Fernandez', role:'Vice Chair', curso:'7mo - Biomed' },
@@ -224,6 +238,7 @@ var CAPS = {
       { f:'4.jpg', name:'Kevin Bravo', role:'Tesorero', curso:'5to - Physics' },
       { f:'5.jpg', name:'Keyla Soria', role:'Web Master', curso:'6to - Biomed' }
     ],
+    advisor: 'Ph.D. Andrés Rosales Acosta',
     timeline: [],
 
     fotos: []
@@ -274,6 +289,7 @@ var CAPS = {
       { f:'4.jpg', name:'Jodie Carrera', role:'Tesorera', curso:'6to - Agroindustry' },
       { f:'5.jpg', name:'Daniela Käslin', role:'Web Master', curso:'5to - Agroindustry' }
     ],
+    advisor: 'Dr. Miguel Ángel Toro-Jarrín',
     timeline: [],
 
     fotos: []
@@ -307,8 +323,8 @@ var CAPS = {
     ],
 
     /* Hechos de la sociedad, no actividades de este capítulo: se pueden
-       afirmar sin preguntarle a nadie. `hacemos` sigue vacío hasta que
-       haya actividades reales que contar. */
+       afirmar sin preguntarle a nadie. `hacemos` lleva las actividades
+       reales de 2026. */
     abre: [
       { t:'Transactions on Geoscience and Remote Sensing',
         d:'La revista de referencia del área.' },
@@ -317,14 +333,26 @@ var CAPS = {
       { t:'Datos abiertos',
         d:'La sociedad promueve conjuntos de datos públicos con los que se puede trabajar sin presupuesto.' }
     ],
-    hacemos:  [],
-    board: [
-      { f:'1.jpg', name:'Darío Maldonado', role:'Chair' },
-      { f:'2.jpg', name:'Soledad Sandoval', role:'Vice Chair' },
-      { f:'3.jpg', name:'Mateo Salas', role:'Secretario' },
-      { f:'4.jpg', name:'Alejandra Vega', role:'Tesorera' },
-      { f:'5.jpg', name:'Angélica Romero', role:'Web Master' }
+    hacemos: [
+      { t:'GeoExplorer Day',
+        d:'Tres jornadas sobre tecnologías geoespaciales y percepción remota, con 151 asistentes. 8 al 10 de abril.' },
+      { t:'Sensores remotos',
+        d:'Capacitación del capítulo con 5 miembros IEEE y 10 invitados. 20 de marzo.' },
+      { t:'Passport to Opportunities',
+        d:'Coorganizado con la ESPE, con 56 miembros IEEE. 13 de julio.' },
+      { t:'Noche en el Museo',
+        d:'Película y búsqueda del tesoro para fortalecer al equipo, con 25 asistentes. 6 de mayo.' },
+      { t:'Presentación y ferias',
+        d:'Presentación del capítulo (19 de marzo) y stands en la Feria de Clubes (22 de abril) y en la Feria IEEE (20 de agosto).' }
     ],
+    board: [
+      { f:'1.jpg', name:'Darío Maldonado', role:'Chair', curso:'9no - Geology' },
+      { f:'2.jpg', name:'Soledad Sandoval', role:'Vice Chair' },
+      { f:'3.jpg', name:'Mateo Salas', role:'Secretario', curso:'5to - Geology' },
+      { f:'4.jpg', name:'Alejandra Vega', role:'Tesorera', curso:'5to - Geology' },
+      { f:'5.jpg', name:'Angélica Romero', role:'Web Master', curso:'5to - Geology' }
+    ],
+    advisor: 'Ph.D. Karla Gabriela Freire Quintanilla',
     timeline: [],
 
     fotos: []
@@ -357,8 +385,8 @@ var CAPS = {
     ],
 
     /* Hechos de la sociedad, no actividades de este capítulo: se pueden
-       afirmar sin preguntarle a nadie. `hacemos` sigue vacío hasta que
-       haya actividades reales que contar. */
+       afirmar sin preguntarle a nadie. `hacemos` lleva las actividades
+       reales de 2026. */
     abre: [
       { t:'IEEE Computational Intelligence Magazine',
         d:'Divulgación de calidad sobre el campo, sin la barrera de entrada del paper.' },
@@ -367,7 +395,22 @@ var CAPS = {
       { t:'Competiciones',
         d:'La sociedad organiza competencias abiertas de optimización y aprendizaje donde se participa con código.' }
     ],
-    hacemos:  [],
+    hacemos: [
+      { t:'1.er lugar en la Ideatón',
+        d:'Yachay Open Science Week, con VoYT, un asistente con IA para consultar trámites de la universidad. 24 de octubre.' },
+      { t:'2.º lugar en el reto Netlife',
+        d:'Interact2Hack 2026, en la USFQ, a 0,1 puntos del primer puesto. Abril.' },
+      { t:'2.º lugar en COMPUFEST',
+        d:'Con Quest Align, que corrige la postura del tronco con realidad virtual y el celular. 7 de mayo.' },
+      { t:'18 becas para KHIPUx Quito',
+        d:'El capítulo gestionó becas completas para 18 estudiantes de Yachay Tech. 9 y 10 de noviembre.' },
+      { t:'Publicaciones',
+        d:'Dos artículos publicados en MDPI (Biology y Engineering Proceedings) y uno en revisión en IEEE Access.' },
+      { t:'Mención en el SIGHT Challenge',
+        d:'Mención honorífica con Willay, una alerta temprana de inundaciones. Reunión Nacional de Ramas, septiembre.' },
+      { t:'Formación y charlas',
+        d:'Mini Hackathon Data for Ecuador, Linux Bootcamp, curso de SQL, Beyond the Prompt y charlas abiertas sobre IA en salud.' }
+    ],
     board: [
       { f:'1.jpg', name:'Manuel Muñoz', role:'Chair', curso:'9no - Computation' },
       { f:'2.jpg', name:'Joseph Tipan', role:'Vice Chair', curso:'9no - Computation' },
@@ -375,6 +418,7 @@ var CAPS = {
       { f:'4.jpg', name:'Carlos Castro', role:'Tesorero', curso:'9no - Computation' },
       { f:'5.jpg', name:'Ariel Pincay', role:'Web Master', curso:'8vo - Computation' }
     ],
+    advisor: 'Ph.D. Manuel Eugenio Morocho Cayamcela',
     timeline: [],
 
     fotos: []
@@ -405,6 +449,7 @@ var CAPS = {
       { f:'4.jpg', name:'Emiliy Perez', role:'Tesorera', curso:'4to - Biomed' },
       { f:'5.jpg', name:'Melanie Landázuri', role:'Web Master', curso:'3ro - Geology' }
     ],
+    advisor: 'Ph.D. Rosa Estefanía Almache Hernández',
     timeline: [],
 
     fotos: []
@@ -453,17 +498,17 @@ var CAPS = {
         d:'La red WIE convoca ayudas de viaje para asistir a congresos, y están en Oportunidades.' }
     ],
     hacemos:  [],
-    /* Directiva renovada en septiembre de 2026. Sin `curso`: la Rama dejo de
-       usar ese formato, y el campo es opcional -si falta, la linea no se
-       dibuja-. Los nombres van como en el resto del sitio, nombre y primer
+    /* Directiva renovada en septiembre de 2026. El `curso` sale de la hoja de
+       directivas de la Rama (diciembre de 2026). Los nombres van como en el resto del sitio, nombre y primer
        apellido, para que las fichas midan lo mismo en los catorce capitulos. */
     board: [
-      { f:'1.jpg', name:'Cristina Lema', role:'Chair' },
-      { f:'2.jpg', name:'Camila Garcés', role:'Vice Chair' },
-      { f:'3.jpg', name:'Iván Vargas', role:'Secretario' },
-      { f:'4.jpg', name:'Kerly Calahorrano', role:'Tesorera' },
-      { f:'5.jpg', name:'Carmen Haro', role:'Web Master' }
+      { f:'1.jpg', name:'Cristina Lema', role:'Chair', curso:'9no - Biomed' },
+      { f:'2.jpg', name:'Camila Garcés', role:'Vice Chair', curso:'5to - Biomed' },
+      { f:'3.jpg', name:'Iván Vargas', role:'Secretario', curso:'9no - Nanotech' },
+      { f:'4.jpg', name:'Kerly Calahorrano', role:'Tesorera', curso:'5to - Physics' },
+      { f:'5.jpg', name:'Carmen Haro', role:'Web Master', curso:'3ro - Agroindustry' }
     ],
+    advisor: 'María Belén Cánchig',
     timeline: [],
 
     fotos: []
@@ -516,6 +561,7 @@ var CAPS = {
       { f:'4.jpg', name:'Matheo Ponce', role:'Tesorero', curso:'4to - Biomed' },
       { f:'5.jpg', name:'Madelyn Calderón', role:'Web Master', curso:'4to - Computation' }
     ],
+    advisor: 'M.Sc. Jhonatan Cruz',
     timeline: [],
 
     fotos: []

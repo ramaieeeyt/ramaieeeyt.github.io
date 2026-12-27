@@ -15,3 +15,8 @@ LOGOS IEEE YT/
 # los recortes ya procesados en assets/img/capitulos/<slug>/ y las portadas en
 # assets/img/archivo/. Quita esta línea si prefieres versionar los originales.
 fotos de capitulos/
+
+# La revista se prepara aqui al lado, pero NO es parte del sitio: lleva fotos de
+# personas, informes internos y paginas guardadas con datos de la cuenta. El repo
+# es publico, asi que un `git add -A` la publicaria entera.
+Revista_IEEE_YT/

@@ -37,10 +37,9 @@
 
     /* --- Cifras de IEEE a nivel global ----------------------------------- */
     stats: [
-      /* Cifras de la guía de membresía de la Rama (rev. agosto 2026): 460.000+
-         miembros en 190+ países. Antes decía 420.000 y 160, que venían de una
-         nota más vieja. */
-      { n:460000, suf:'+', label:'Miembros en el mundo' },
+      /* Cifras de ieee.org/about/at-a-glance, leídas el 27-12-2026: 533.000+
+         miembros en 190+ países. La guía de la Rama (ago-2026) decía 460.000. */
+      { n:533000, suf:'+', label:'Miembros en el mundo' },
       { n:190,    suf:'+', label:'Países' },
       { n:14,     suf:'',  label:'Capítulos y grupos aquí' },
       { n:8,      suf:'',  label:'Años de membresía estudiantil' }
