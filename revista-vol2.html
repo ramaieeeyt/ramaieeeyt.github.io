@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es-EC">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Misma política que el resto del sitio. Ver la nota larga en index.html. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; frame-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>YIEEE Frontiers Vol. 2 — leer en línea · IEEE Yachay Tech</title>
+<meta name="description" content="La segunda edición de YIEEE Frontiers, la revista de la Rama Estudiantil IEEE de la Universidad Yachay Tech: 58 páginas para pasar en línea o descargar en PDF.">
+<meta name="theme-color" content="#04142b">
+<link rel="icon" href="assets/logo/ieee-blue.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/logo/ieee-blue.svg">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="YIEEE Frontiers Vol. 2">
+<meta property="og:description" content="El año 2026 de IEEE Yachay Tech, en 58 páginas.">
+<meta property="og:image" content="https://ramaieeeyt.github.io/assets/img/revista/edicion-02.jpg">
+<meta property="og:locale" content="es_EC">
+<link rel="canonical" href="https://ramaieeeyt.github.io/revista-vol2.html">
+<meta property="og:url" content="https://ramaieeeyt.github.io/revista-vol2.html">
+<meta property="og:site_name" content="IEEE Yachay Tech University Student Branch">
+
+<link rel="stylesheet" href="css/fonts.css?v=136">
+<link rel="stylesheet" href="css/lector.css?v=136">
+</head>
+
+<body>
+<header class="barra">
+  <a class="volver" href="revista.html"><span aria-hidden="true">←</span> <span class="volver__t">La revista</span></a>
+  <h1 class="titulo"><b>YIEEE Frontiers</b> <span>Vol. 2 · 2026</span></h1>
+  <div class="acciones">
+    <button type="button" class="boton" id="b-indice" aria-expanded="false" aria-controls="indice">Índice</button>
+    <button type="button" class="boton" id="b-ampliar">Ampliar</button>
+    <a class="boton boton--pdf" href="assets/revista/vol2/YIEEE-Frontiers-Vol2.pdf" download>PDF <small>26 MB</small></a>
+    <button type="button" class="boton boton--completa" id="b-completa" hidden>Pantalla completa</button>
+  </div>
+</header>
+
+<main class="mesa" id="mesa" aria-label="Páginas de la revista">
+  <button type="button" class="flecha flecha--ant" data-paso="-1" aria-label="Página anterior">‹</button>
+  <div class="libro" id="libro">
+    <div class="hueco hueco--izq" id="h-izq"></div>
+    <div class="hueco hueco--der" id="h-der"></div>
+  </div>
+  <button type="button" class="flecha flecha--sig" data-paso="1" aria-label="Página siguiente">›</button>
+</main>
+
+<footer class="pie">
+  <button type="button" class="paso" data-paso="-1" aria-label="Página anterior">‹</button>
+  <input type="range" class="salto" id="salto" min="1" max="58" value="1" aria-label="Ir a una página">
+  <output class="contador" id="contador" for="salto" aria-live="polite">1 de 58</output>
+  <button type="button" class="paso" data-paso="1" aria-label="Página siguiente">›</button>
+</footer>
+
+<aside class="indice" id="indice" aria-label="Índice" hidden></aside>
+
+<div class="lupa" id="lupa" role="dialog" aria-modal="true" aria-label="Página ampliada" hidden>
+  <button type="button" class="lupa__cerrar" id="lupa-cerrar" aria-label="Cerrar la página ampliada">✕</button>
+  <div class="lupa__hojas" id="lupa-hojas"></div>
+</div>
+
+<div class="aviso" id="aviso" hidden>
+  <p>Este navegador no puede mostrar las páginas. Puedes leer la revista completa en PDF.</p>
+  <a class="boton boton--pdf" href="assets/revista/vol2/YIEEE-Frontiers-Vol2.pdf" download>Descargar PDF <small>26 MB</small></a>
+</div>
+<noscript>
+  <p class="aviso">Para pasar las páginas hace falta JavaScript.
+    <a href="assets/revista/vol2/YIEEE-Frontiers-Vol2.pdf" download>Descargar la revista en PDF (26 MB)</a>.</p>
+</noscript>
+
+<script src="js/revista-vol2.js?v=136"></script>
+<script src="js/lector.js?v=136"></script>
+</body>
+</html>

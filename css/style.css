@@ -1331,6 +1331,10 @@ body.menu-open .nav__burger span::after{transform:translateY(-6px) rotate(-45deg
   max-width:34ch;
 }
 
+.revista__enlaces{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 1.2rem;margin-top:.9rem}
+.revista__enlaces .btn{padding:.85rem 1.3rem}
+.revista__descarga{font-size:.82rem;font-weight:700;color:var(--ieee-blue)}
+
 /* -- la convocatoria ------------------------------------------------------ */
 .convs{
   display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));

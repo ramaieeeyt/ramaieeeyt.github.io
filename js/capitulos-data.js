@@ -549,8 +549,8 @@ var CAPS = {
       { t:'Financiación de proyectos',
         d:'SIGHT convoca fondos para proyectos de grupos locales, pensados para presupuestos pequeños.' },
       { t:'Red de grupos',
-        d:'Cientos de grupos SIGHT en el mundo, con proyectos documentados que sirven de punto de partida.' },
-      { t:'IEEE HTC',
+        d:'Grupos SIGHT en todo el mundo, con proyectos documentados que sirven de punto de partida.' },
+      { t:'IEEE GHTC',
         d:'La conferencia de tecnología humanitaria, donde se presentan proyectos de este tipo.' }
     ],
     hacemos:  [],

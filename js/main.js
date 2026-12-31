@@ -376,29 +376,30 @@
        Vive en su propia página, revista.html, igual que los capítulos. Las
        portadas están en assets/img/revista/.
 
-       DOS números, no tres. La primera edición es YIEEE Frontiers de mayo de
-       2025, publicada y legible entera en el enlace: confirmado abriendo el
-       flipbook y comparando la portada. La segunda está en preparación —el
-       cartel de la Rama dice «EN ESTA SEGUNDA EDICIÓN»— y su portada sale del
-       concurso de fotografía, por eso va marcada con `proximo` y se lleva las
-       dos columnas del expositor; la maqueta enseña el hueco reservado.
+       Dos números publicados. El Vol. 2 (diciembre de 2026) se lee en el
+       propio sitio, en revista-vol2.html (js/lector.js), y se descarga en
+       PDF; sus páginas están en assets/revista/vol2/. El Vol. 1 (mayo de
+       2025) sigue en el flipbook donde se publicó.
 
        `url` = número publicado y se puede leer. Sin `url`, no se enlaza.
+       `pdf` = además se puede descargar.
 
        REGLA DE SIEMPRE: si `convoca` se queda vacío, la convocatoria no se
        dibuja y la sección se queda solo con las portadas. Una revista sin
        convocatoria abierta es verdad; una convocatoria cerrada que sigue
        pidiendo artículos, no.
 
-       Las reglas de cada apartado están copiadas literalmente de los carteles
-       de lineamientos de la Rama. Si cambian allí, cámbialas aquí.
+       Para abrir la del Vol. 3, llena `convoca` con un objeto { t, r } por
+       apartado (título y regla); las de 2026 están en el historial de git.
        `enlace` es el formulario de inscripción: mientras esté vacío no se
        dibuja el botón, y el cierre remite a Instagram.                      */
     revista: {
       numeros: [
         { f:'edicion-02.jpg', t:'YIEEE Frontiers',
-          n:'Segunda edición · Vol. 2', fecha:'En preparación', proximo:true,
-          pie:'Abierta a envíos de los miembros en los seis apartados de abajo.',
+          n:'Segunda edición · Vol. 2', fecha:'Diciembre de 2026',
+          url:'revista-vol2.html',
+          pdf:'assets/revista/vol2/YIEEE-Frontiers-Vol2.pdf', peso:'26 MB',
+          pie:'El año 2026 de la Rama en 58 páginas.',
           alt:'Portada de la segunda edición de YIEEE Frontiers, sobre una ' +
               'mancha de acuarela azul, con la portada del sitio web de la Rama' },
         { f:'edicion-01.jpg', t:'YIEEE Frontiers',
@@ -408,20 +409,7 @@
           pie:'Publicada y legible entera.',
           alt:'Portada de la primera edición, YIEEE Frontiers de mayo de 2025' }
       ],
-      convoca: [
-        { t:'Galería fotográfica y portada',
-          r:'Fotos propias · horizontales · mínimo 1920 px · de eventos IEEE YT de 2026' },
-        { t:'Artículos de divulgación',
-          r:'Máx. 800 palabras · tema de ciencia, ingeniería o tecnología · al menos 2 fuentes citadas' },
-        { t:'Éxitos de estudiantes y profesores',
-          r:'Nominación propia o de terceros · logro de 2026 · evidencia: certificado, enlace o publicación' },
-        { t:'Testimonios de miembros',
-          r:'Máx. 150 palabras · una foto del autor · miembro o voluntario IEEE' },
-        { t:'Becas y viajes',
-          r:'Máx. 200 palabras · 2 fotos · beca o viaje obtenido en 2026' },
-        { t:'Frases inspiradoras',
-          r:'Máx. 25 palabras · propia, o cita con el nombre del autor' }
-      ],
+      convoca: [],
       enlace: ''   /* ← el formulario de inscripción, cuando lo haya */
     }
   };
@@ -682,10 +670,14 @@
         var lamina =
           '<img class="revista__lamina" src="assets/img/revista/' + esc(n.f) + V +
               '" alt="' + esc(n.alt || n.t) + '" loading="lazy" decoding="async">';
+        /* Lo que está fuera del sitio se abre en otra pestaña; el lector
+           propio, en la misma. */
+        var destino = /^https?:/.test(n.url || '')
+          ? ' target="_blank" rel="noopener noreferrer"' : '';
         fig.innerHTML =
           (n.url
-            ? '<a class="revista__abrir" href="' + esc(n.url) +
-              '" target="_blank" rel="noopener noreferrer">' + lamina +
+            ? '<a class="revista__abrir" href="' + esc(n.url) + '"' + destino + '>' +
+              lamina +
               '<span class="revista__leer">Leerla <i aria-hidden="true">→</i></span></a>'
             : lamina) +
           '<figcaption class="revista__pie">' +
@@ -694,13 +686,25 @@
             (n.proximo ? '<em>' + esc(n.fecha) + '</em>'
                        : '<span>' + esc(n.fecha) + '</span>') +
             (n.pie ? '<small>' + esc(n.pie) + '</small>' : '') +
+            /* En el celular no hay «pasar el ratón»: los enlaces van a la vista. */
+            (n.pdf
+              ? '<div class="revista__enlaces">' +
+                  '<a class="btn btn--blue" href="' + esc(n.url) + '">Leer en línea ' +
+                    '<span class="btn__arrow" aria-hidden="true">→</span></a>' +
+                  '<a class="revista__descarga" href="' + esc(n.pdf) + '" download>' +
+                    'Descargar PDF (' + esc(n.peso) + ')</a>' +
+                '</div>'
+              : '') +
           '</figcaption>';
         rack.appendChild(fig);
       });
     }
 
     var conv = $('#revista-convoca');
-    if (conv && R.convoca && R.convoca.length) {
+    var abierta = !!(R.convoca && R.convoca.length);
+    var bloque = $('#convocatoria');
+    if (bloque) bloque.hidden = !abierta;
+    if (conv && abierta) {
       R.convoca.forEach(function (c, i) {
         var num = (i + 1 < 10 ? '0' : '') + (i + 1);
         conv.appendChild(el('article', 'conv',
