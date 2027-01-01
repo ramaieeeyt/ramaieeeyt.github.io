@@ -117,8 +117,8 @@ var CAPS = {
     board: [
       { f:'1.jpg', name:'Calero Julian', role:'Chair', curso:'8vo - Biomed' },
       { f:'2.jpg', name:'Karen Shuguli', role:'Vice Chair', curso:'8vo - Biomed' },
-      { f:'3.jpg', name:'Angelly Gómez', role:'Secretaria', curso:'5to - Biomed' },
-      { f:'4.jpg', name:'Jade Mayorga', role:'Tesorera', curso:'8vo - Biomed' },
+      { f:'3.jpg', name:'Jade Mayorga', role:'Secretaria', curso:'8vo - Biomed' },
+      { f:'4.jpg', name:'Sheyla Arteaga', role:'Tesorera', curso:'8vo - Biomed' },
       { f:'5.jpg', name:'Camila Alvarado', role:'Web Master', curso:'6to - Biomed' }
     ],
     advisor: 'Ph.D. Fernando Villalba Meneses',
@@ -171,7 +171,7 @@ var CAPS = {
     board: [
       { f:'1.jpg', name:'Brittany Jiménez', role:'Chair', curso:'5to - Nanotech' },
       { f:'2.jpg', name:'Luis Ruiz', role:'Vice Chair', curso:'5to - Biomed' },
-      { f:'3.jpg', name:'Mateo Jiménez', role:'Secretario', curso:'5to - Computation' },
+      { f:'3.jpg', name:'Erick Olivo', role:'Secretario', curso:'7mo - Computation' },
       { f:'4.jpg', name:'Domenica Morillo', role:'Tesorera', curso:'5to - Biomed' },
       { f:'5.jpg', name:'Alexandra Suquillo', role:'Web Master', curso:'3ro - Biomed' }
     ],
@@ -283,8 +283,8 @@ var CAPS = {
     ],
     hacemos:  [],
     board: [
-      { f:'1.jpg', name:'Willmer Illescas', role:'Chair', curso:'8vo - Agroindustry' },
-      { f:'2.jpg', name:'Jean Wand', role:'Vice Chair', curso:'4to - Agroindustry' },
+      { f:'1.jpg', name:'Jean Wand', role:'Chair', curso:'4to - Agroindustry' },
+      { f:'2.jpg', name:'Willmer Illescas', role:'Vice Chair', curso:'8vo - Agroindustry' },
       { f:'3.jpg', name:'Ángeles Guaranga', role:'Secretaria', curso:'6to - Agroindustry' },
       { f:'4.jpg', name:'Jodie Carrera', role:'Tesorera', curso:'6to - Agroindustry' },
       { f:'5.jpg', name:'Daniela Käslin', role:'Web Master', curso:'5to - Agroindustry' }
@@ -337,7 +337,7 @@ var CAPS = {
       { t:'GeoExplorer Day',
         d:'Tres jornadas sobre tecnologías geoespaciales y percepción remota, con 151 asistentes. 8 al 10 de abril.' },
       { t:'Sensores remotos',
-        d:'Capacitación del capítulo con 5 miembros IEEE y 10 invitados. 20 de marzo.' },
+        d:'Capacitación del capítulo con 5 miembros IEEE y 10 invitados. 19 de marzo.' },
       { t:'Passport to Opportunities',
         d:'Coorganizado con la ESPE, con 56 miembros IEEE. 13 de julio.' },
       { t:'Noche en el Museo',
@@ -446,8 +446,9 @@ var CAPS = {
       { f:'1.jpg', name:'Shirley Criollo', role:'Chair', curso:'9no - Biomed' },
       { f:'2.jpg', name:'Isaac Gavilanes', role:'Vice Chair', curso:'7mo - Biomed' },
       { f:'3.jpg', name:'Ethan Guevara', role:'Secretario', curso:'7mo - Biomed' },
-      { f:'4.jpg', name:'Emiliy Perez', role:'Tesorera', curso:'4to - Biomed' },
-      { f:'5.jpg', name:'Melanie Landázuri', role:'Web Master', curso:'3ro - Geology' }
+      { f:'4.jpg', name:'Emily Pérez', role:'Tesorera', curso:'4to - Biomed' },
+      { f:'5.jpg', name:'Melanie Landázuri', role:'Web Master', curso:'3ro - Geology' },
+      { f:'6.jpg', name:'Kennedy Rodríguez', role:'Web Master', curso:'7mo - Biomed' }
     ],
     advisor: 'Ph.D. Rosa Estefanía Almache Hernández',
     timeline: [],
@@ -618,6 +619,7 @@ var CAPS = {
       { f:'4.jpg', name:'Hilary Chaglla', role:'Tesorera', curso:'6to - Computation' },
       { f:'5.jpg', name:'Ismael Paredes', role:'Web Master', curso:'7mo - Computation' }
     ],
+    advisor: 'Cristhian Iza Paredes',
     timeline: [],
     fotos:    []
   },
@@ -673,6 +675,7 @@ var CAPS = {
       { f:'4.jpg', name:'María José Flores', role:'Tesorera', curso:'10mo - Biomed' },
       { f:'5.jpg', name:'Heidy Vargas', role:'Web Master', curso:'5to - Biomed' }
     ],
+    advisor: 'Ph.D. Diego H. Peluffo-Ordóñez',
     timeline: [],
     fotos:    []
   },
@@ -783,6 +786,7 @@ var CAPS = {
       { f:'5.jpg', name:'Polo Cuchala', role:'Web Master', curso:'6to - Physics' },
       { f:'6.jpg', name:'Brittany Jiménez', role:'Web Master', curso:'6to - Nanotech' }
     ],
+    advisor: 'Carlos Reinoso',
     timeline: [],
     fotos:    []
   }
